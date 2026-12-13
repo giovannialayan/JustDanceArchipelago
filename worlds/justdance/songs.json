@@ -335,7 +335,7 @@
     { "title": "Drop the Mambo", "game": "Just Dance 2016", "difficulty": "Hard", "coaches": 1, "jdplus": true },
     { "title": "Drum Go Dum", "game": "Just Dance Unlimited", "difficulty": "Extreme", "coaches": 4, "jdplus": false },
     { "title": "Dubidubidu (Chipi Chipi Chapa Chapa)", "game": "Just Dance 2025", "difficulty": "Easy", "coaches": 1, "jdplus": false },
-    { "title": "Dynamite", "game": "Just Dance 3", "difficulty": "Easy", "coaches": 4, "jdplus": true },
+    { "title": "Dynamite", "game": "Just Dance 3", "difficulty": "Easy", "coaches": 4, "jdplus": false },
     { "title": "Dynamite", "game": "Just Dance 2023", "difficulty": "Medium", "coaches": 1, "jdplus": true },
     { "title": "Dynamite (Extreme Version)", "game": "Just Dance 2023", "difficulty": "Extreme", "coaches": 4, "jdplus": true },
     { "title": "El Tiki", "game": "Just Dance 2017", "difficulty": "Easy", "coaches": 2, "jdplus": false },

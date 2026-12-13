@@ -10,6 +10,16 @@ class SongCount(Range):
     range_end = 1180
     default = 40
 
+class SongCountPercent(Range):
+    """
+    percentage of available songs that will be required to be completed to win
+    setting this to a value above zero overrides the "song_count" option, use this for random song count
+    """
+    display_name = "percent number of songs"
+    range_start = 0
+    range_end = 100
+    default = 0
+
 class StartingSongs(Range):
     """
     number of songs to start unlocked
@@ -41,6 +51,7 @@ class GamePool(OptionSet):
 @dataclass
 class JustDanceOptions(PerGameCommonOptions):
     song_count: SongCount
+    song_percent: SongCountPercent
     starting_songs: StartingSongs
     required_score: RequiredScore
     game_pool: GamePool

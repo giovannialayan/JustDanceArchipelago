@@ -3,6 +3,7 @@ from worlds.AutoWorld import World, WebWorld
 from BaseClasses import ItemClassification, Region, LocationProgressType, Tutorial, CollectionState
 from .locations_items import JustDanceItem, JustDanceLocation, ItemData, item_table, jd_locations, jd_item_id_to_name, jd_item_name_to_id, jd_location_id_to_name, jd_location_name_to_id
 from .options import JustDanceOptions
+import math
 
 #https://github.com/ArchipelagoMW/Archipelago/blob/main/docs/world%20api.md
 
@@ -72,7 +73,6 @@ class JustDanceWorld(World):
     }
 
     def generate_early(self):
-        self.song_count = self.options.song_count.value
         self.game_pool = [self.game_dict[game] for game in list(self.options.game_pool.value)]
 
         if len(self.game_pool) == 0:
@@ -87,6 +87,12 @@ class JustDanceWorld(World):
             for key, item in item_table.items()
             if item.jdgame in self.game_pool or ("Just Dance+" in self.game_pool and item.jdplus)
         ]
+
+        song_percent = self.options.song_percent
+        if song_percent > 0:
+            self.song_count = math.floor(len(song_pool_tuple_list) * (song_percent / 100))
+        else:
+            self.song_count = self.options.song_count.value
 
         if self.song_count > len(song_pool_tuple_list):
             self.song_count = len(song_pool_tuple_list)
